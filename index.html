@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yatharth Katyal | Aerospace Engineering Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #131c31;
+      --border: #22304d;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #7dd3fc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      padding: 4.5rem 0 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      font-size: 1.125rem;
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 1.75rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.15rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      background-color: var(--card);
+      color: var(--text);
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--text);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #0b1120;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      color: #0b1120;
+    }
+
+    section {
+      padding: 3rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1.25rem;
+      color: #f8fafc;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: #f8fafc;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background-color: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+
+    .skill-group p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .cert-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem 1.35rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .cert-item h3 {
+      font-size: 1rem;
+      color: #f8fafc;
+    }
+
+    .cert-item span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">Aerospace Engineering Student • Arizona State University</div>
+      <h1>Yatharth Katyal</h1>
+      <p class="subtitle">
+        Undergraduate studying Aerospace Engineering in Tempe, AZ. Focused on hands-on engineering,
+        flight and dynamics simulation, CAD modeling, and building practical tools in Python and MATLAB.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn" href="#certifications">Certifications</a>
+        <a class="btn" href="https://github.com/yatharthkatyal" target="_blank">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/YOUR-LINKEDIN-HERE" target="_blank">LinkedIn</a>
+        <a class="btn" href="mailto:YOUR-EMAIL@asu.edu">Email</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill-group">
+          <h3>Simulation & Analysis</h3>
+          <p>MATLAB, Simulink, LoggerPro, Microsoft Office Suite</p>
+        </div>
+        <div class="skill-group">
+          <h3>Programming</h3>
+          <p>Python (in progress via CS50 & applied aerospace scripting), HTML/CSS</p>
+        </div>
+        <div class="skill-group">
+          <h3>Design & Media</h3>
+          <p>CAD (parametric modeling & assemblies), Adobe Photoshop</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>MATLAB & Simulink Modeling</h3>
+            <p>Placeholder: Add a short summary of a simulation, curve-fitting lab, or Simulink model you built for class or personal practice.</p>
+            <div class="tags">
+              <span class="tag">MATLAB</span>
+              <span class="tag">Simulink</span>
+            </div>
+          </div>
+          <a href="https://github.com/yatharthkatyal" target="_blank">View on GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>CAD Component / Assembly</h3>
+            <p>Placeholder: Describe a part or assembly you modeled (e.g., rocket fin mount, bracket, or CubeSat frame) and include screenshots later.</p>
+            <div class="tags">
+              <span class="tag">CAD</span>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+          <a href="https://github.com/yatharthkatyal" target="_blank">View on GitHub →</a>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Python Engineering Script</h3>
+            <p>Placeholder: Share a Python script such as a 2D trajectory calculator, standard atmosphere solver, or data-plotting tool.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+          </div>
+          <a href="https://github.com/yatharthkatyal" target="_blank">View on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications & Training</h2>
+
+      <div class="cert-item">
+        <div>
+          <h3>MATLAB Onramp</h3>
+          <span>MathWorks Training Services • Completed</span>
+        </div>
+        <a class="btn" href="YOUR-CERTIFICATE-LINK-OR-PDF" target="_blank">View Certificate</a>
+      </div>
+
+      <div class="cert-item">
+        <div>
+          <h3>Simulink Onramp</h3>
+          <span>MathWorks Training Services • In Progress</span>
+        </div>
+        <span class="tag">Coming Soon</span>
+      </div>
+
+      <div class="cert-item">
+        <div>
+          <h3>Adobe Photoshop Online Training</h3>
+          <span>Digital Imaging & Post-Processing • Completed</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Yatharth Katyal • Built with GitHub Pages
+    </div>
+  </footer>
+
+</body>
+</html>
